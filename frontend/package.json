@@ -9,7 +9,7 @@
     "format": "prettier --write src *.mjs package.json"
   },
   "dependencies": {
-    "@fishaudio/agent-client": "1.0.0"
+    "@fishaudio/agent-client": "1.1.0"
   },
   "devDependencies": {
     "@types/dom-mediacapture-record": "1.0.22",
